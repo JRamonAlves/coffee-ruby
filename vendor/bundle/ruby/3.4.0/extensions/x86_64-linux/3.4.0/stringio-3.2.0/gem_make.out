@@ -1,0 +1,19 @@
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+/usr/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-pk625n sitelibdir\=./.gem.20251225-71266-pk625n clean
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-pk625n sitelibdir\=./.gem.20251225-71266-pk625n
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-pk625n sitelibdir\=./.gem.20251225-71266-pk625n install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20251225-71266-pk625n
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-pk625n sitelibdir\=./.gem.20251225-71266-pk625n clean

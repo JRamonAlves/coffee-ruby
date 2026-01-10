@@ -1,0 +1,18 @@
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+/usr/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-j2ny0s sitelibdir\=./.gem.20251225-71266-j2ny0s clean
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-j2ny0s sitelibdir\=./.gem.20251225-71266-j2ny0s
+compiling websocket_mask.c
+linking shared-object websocket_mask.so
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-j2ny0s sitelibdir\=./.gem.20251225-71266-j2ny0s install
+/usr/bin/install -c -m 0755 websocket_mask.so ./.gem.20251225-71266-j2ny0s
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-j2ny0s sitelibdir\=./.gem.20251225-71266-j2ny0s clean

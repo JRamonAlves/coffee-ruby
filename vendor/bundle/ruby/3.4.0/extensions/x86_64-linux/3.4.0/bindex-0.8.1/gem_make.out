@@ -1,0 +1,18 @@
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+/usr/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-pcp9cf sitelibdir\=./.gem.20251225-71266-pcp9cf clean
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-pcp9cf sitelibdir\=./.gem.20251225-71266-pcp9cf
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.so
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-pcp9cf sitelibdir\=./.gem.20251225-71266-pcp9cf install
+/usr/bin/install -c -m 0755 cruby.so ./.gem.20251225-71266-pcp9cf/skiptrace/internal
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-pcp9cf sitelibdir\=./.gem.20251225-71266-pcp9cf clean

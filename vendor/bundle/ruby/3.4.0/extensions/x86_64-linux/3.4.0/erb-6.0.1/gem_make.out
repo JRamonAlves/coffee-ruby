@@ -1,0 +1,19 @@
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+/usr/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-kt1ndk sitelibdir\=./.gem.20251225-71266-kt1ndk clean
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-kt1ndk sitelibdir\=./.gem.20251225-71266-kt1ndk
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-kt1ndk sitelibdir\=./.gem.20251225-71266-kt1ndk install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20251225-71266-kt1ndk/erb
+
+current directory: /home/vtex/coffee-crud/vendor/bundle/ruby/3.4.0/gems/erb-6.0.1/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251225-71266-kt1ndk sitelibdir\=./.gem.20251225-71266-kt1ndk clean
